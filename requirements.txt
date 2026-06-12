@@ -1,0 +1,11 @@
+# AY — encoder-only physics surrogate
+# Core
+torch>=2.1
+numpy>=1.24
+scipy>=1.10
+
+# AirFRANS / CFD data loading (VTU/VTP meshes)
+pyvista>=0.43
+
+# Optional: test runner (the suite also runs as a plain script)
+pytest>=7.0
